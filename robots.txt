@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://staruptechnologie-svg.github.io/homeo/sitemap.xml
